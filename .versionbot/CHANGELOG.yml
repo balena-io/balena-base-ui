@@ -1,4 +1,44 @@
 - commits:
+    - subject: Update balena/open-balena-base Docker tag to v23
+      hash: 3eeb89f2f753401597e74d2924734343f5f8ce01
+      body: |
+        Update balena/open-balena-base from 22.2.4 to 23.0.0
+      footer:
+        Change-type: patch
+        change-type: patch
+      author: balena-renovate[bot]
+      nested:
+        - commits:
+            - subject: Move s6-overlay user bundle to user-bundles.d
+              hash: 045228eea997bd30d3c3f2663e1ca3e29e4eec11
+              body: >
+                s6-overlay 3.2.3.2 deprecates bundles in s6-rc.d/user. If
+                s6-rc.d/user
+
+                exists, rc.init drops user-bundles.d from the compile, so a
+                derived
+
+                image that still uses s6-rc.d/user would silently lose the base
+
+                services. s6-init now exits with an error if s6-rc.d/user or
+                user2
+
+                exists. Derived images must move their entries to
+                user-bundles.d.
+              footer:
+                Change-type: major
+                change-type: major
+                Signed-off-by: Kyle Harding <kyle@balena.io>
+                signed-off-by: Kyle Harding <kyle@balena.io>
+              author: Kyle Harding
+              nested: []
+          version: open-balena-base-23.0.0
+          title: ""
+          date: 2026-12-08T16:04:31.820Z
+  version: 12.0.84
+  title: ""
+  date: 2026-12-09T08:48:32.471Z
+- commits:
     - subject: Update balena/open-balena-base Docker tag to v22.2.4
       hash: dd588916f7d72e4921a49e27664b3df26fafb9f1
       body: |
