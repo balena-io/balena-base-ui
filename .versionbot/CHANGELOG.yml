@@ -1,4 +1,30 @@
 - commits:
+    - subject: Update balena/open-balena-base Docker tag to v23.0.3
+      hash: f270502251bf47385aac3529dbbf992a692e7a62
+      body: |
+        Update balena/open-balena-base from 23.0.2 to 23.0.3
+      footer:
+        Change-type: patch
+        change-type: patch
+      author: balena-renovate[bot]
+      nested:
+        - commits:
+            - subject: Update debian:13 Docker digest to a6a49c7
+              hash: 335c5a797789dd0fed462425c0fa0a8e6d01055f
+              body: |
+                Update debian
+              footer:
+                Change-type: patch
+                change-type: patch
+              author: balena-renovate[bot]
+              nested: []
+          version: open-balena-base-23.0.3
+          title: ""
+          date: 2026-12-19T03:23:01.965Z
+  version: 12.0.87
+  title: ""
+  date: 2026-12-19T03:53:12.792Z
+- commits:
     - subject: Update balena/open-balena-base Docker tag to v23.0.2
       hash: 6598c5a7bbaa9ae18bd9a296ad5db27a801cd6d0
       body: |
